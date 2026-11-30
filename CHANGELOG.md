@@ -1,3 +1,7 @@
+## 2.0.0 - Unreleased
+* **Breaking:** raise the minimum supported Flutter and Dart versions to 3.44 and 3.12 for the Kotlin compiler options DSL.
+* **Android:** migrate Kotlin compilation to AGP 9 built-in Kotlin.
+
 ## 1.6.0 - October 16, 2026
 * **Android:** never disable `MainActivity` or other real activities when switching icons. Only activity-aliases are toggled. Fixes the app not opening after an icon change [7](https://github.com/chandrabezzo/flutter_dynamic_icon_plus/issues/7), crashes when launching from Android Studio [11](https://github.com/chandrabezzo/flutter_dynamic_icon_plus/issues/11) and push notifications not opening the app [5](https://github.com/chandrabezzo/flutter_dynamic_icon_plus/issues/5). An activity left disabled by older versions is re-enabled on the next icon change.
 * **Android:** `setAlternateIconName(iconName: null)` restores the default icon again [8](https://github.com/chandrabezzo/flutter_dynamic_icon_plus/issues/8).
